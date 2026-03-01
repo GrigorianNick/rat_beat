@@ -1,0 +1,10 @@
+[package]
+name = "rat_beat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+id3 = "1.16.4"
+ratatui = "0.30.0"
+rodio = "0.21.1"
+walkdir = "2.5.0"
